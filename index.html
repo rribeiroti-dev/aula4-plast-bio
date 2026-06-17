@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlastBio | Bobinas Plásticas Sustentáveis</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Plast<span>Bio</span></a>
+            <button class="menu-toggle" aria-label="Abrir menu">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#produtos" class="nav-link">Produtos</a>
+                <a href="#sustentabilidade" class="nav-link">Sustentabilidade</a>
+                <a href="#parceiros" class="nav-link">Fornecedores</a>
+                <a href="#contato" class="btn-primary nav-btn">Fale Conosco</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <h1>Bobinas Plásticas de Alta Performance com Consciência Ambiental</h1>
+            <p>Atendemos sua indústria com tecnologia de ponta, flexibilidade e o compromisso verde que o futuro exige.</p>
+            <div class="hero-buttons">
+                <a href="#produtos" class="btn-primary">Nossos Produtos</a>
+                <a href="#contato" class="btn-secondary">Seja um Fornecedor</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="produtos" class="section">
+        <div class="container">
+            <h2 class="section-title">Soluções em Bobinas</h2>
+            <p class="section-subtitle">Alta resistência e personalização para o seu negócio.</p>
+            
+            <div class="grid-cards">
+                <div class="card">
+                    <i class="fas fa-box-open card-icon"></i>
+                    <h3>Bobinas Film Stretch</h3>
+                    <p>Proteção e estabilização ideal para paletização e transporte de cargas em segurança.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-recycle card-icon"></i>
+                    <h3>Bobinas Recicladas (PCR)</h3>
+                    <p>Produzidas com resina pós-consumo, reduzindo a pegada de carbono sem perder a resistência.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-seedling card-icon"></i>
+                    <h3>Filmes Oxibiodegradáveis</h3>
+                    <p>Tecnologia que acelera a degradação no meio ambiente, ideal para marcas sustentáveis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sustentabilidade" class="section bg-light">
+        <div class="container info-block">
+            <div class="info-text">
+                <h2>Nosso Compromisso Verde</h2>
+                <p>Acreditamos que a indústria do plástico pode caminhar lado a lado com a preservação ambiental. Otimizamos nossos processos para reduzir desperdícios, reutilizar aparas industriais e focar na economia circular.</p>
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Zero desperdício de matéria-prima em fábrica.</li>
+                    <li><i class="fas fa-check-circle"></i> Parcerias com cooperativas de reciclagem certificadas.</li>
+                    <li><i class="fas fa-check-circle"></i> Energia de fontes 100% renováveis na produção.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="parceiros" class="section">
+        <div class="container">
+            <h2 class="section-title">Espaço do Fornecedor</h2>
+            <p class="section-subtitle">Buscamos parceiros alinhados com inovação tecnológica e critérios rigorosos de sustentabilidade.</p>
+            
+            <div class="grid-cards row-layout">
+                <div class="card card-horizontal">
+                    <i class="fas fa-industry"></i>
+                    <div>
+                        <h3>Maquinários e Peças</h3>
+                        <p>Se você fornece extrusoras, rebobinadeiras ou tecnologias de automação industrial, queremos te conhecer.</p>
+                    </div>
+                </div>
+                <div class="card card-horizontal">
+                    <i class="fas fa-leaf"></i>
+                    <div>
+                        <h3>Matéria-Prima e Resinas</h3>
+                        <p>Compramos PEBD, PEAD e aditivos biodegradáveis de distribuidores homologados e com laudo técnico.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="section bg-dark">
+        <div class="container">
+            <h2 class="section-title text-white">Fale Conosco</h2>
+            <p class="section-subtitle text-light">Escolha o seu perfil para um atendimento agilizado.</p>
+            
+            <div class="contact-tabs">
+                <button class="tab-btn active" onclick="switchForm('cliente')">Quero Comprar</button>
+                <button class="tab-btn" onclick="switchForm('fornecedor')">Quero Fornecer</button>
+            </div>
+
+            <form id="main-form" class="contact-form" onsubmit="handleFormSubmit(event)">
+                <input type="hidden" id="form-type" value="cliente">
+                
+                <div class="form-group">
+                    <label for="name">Nome / Empresa</label>
+                    <input type="text" id="name" required placeholder="Ex: João da Silva / Embalagens S.A.">
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" required placeholder="seuemail@empresa.com">
+                </div>
+                <div class="form-group msg-group">
+                    <label id="msg-label" for="message">Sua Necessidade (Volume, medidas, etc.)</label>
+                    <textarea id="message" rows="4" required placeholder="Descreva brevemente sua solicitação..."></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-block">Enviar Mensagem</button>
+            </form>
+            <div id="form-feedback" class="form-feedback hidden"></div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 PlastBio Indústria de Plásticos Ltda. Todos os direitos reservados.</p>
+            <div class="footer-socials">
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
